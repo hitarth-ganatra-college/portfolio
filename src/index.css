@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-primary: #faf9f5;
+  --bg-stage: #ece8de;
+  --bg-elevated: #ffffff;
+  --bg-muted: #e4dfd3;
+  --text-primary: #121417;
+  --text-secondary: #374151;
+  --text-muted: #5b616e;
+  --border-subtle: #e2dfd7;
+  --border-strong: #cfc9bc;
+  --accent: #d9531e;
+  --accent-hover: #b84214;
+  --accent-contrast: #ffffff;
+  --accent-soft: rgba(217, 83, 30, 0.11);
+  --grid-dot: rgba(18, 20, 23, 0.09);
+  --brain-primary: #c2410c;
+  --brain-secondary: #1e293b;
+  --sprite-hair: #1e293b;
+  --sprite-pants: #334155;
+  --sprite-legs: #1e293b;
+  --sprite-shadow: rgba(0, 0, 0, 0.22);
+}
+
+.dark {
+  --bg-primary: #0b0d11;
+  --bg-stage: #13171f;
+  --bg-elevated: #181c24;
+  --bg-muted: #202530;
+  --text-primary: #f3f2ee;
+  --text-secondary: #d1d5db;
+  --text-muted: #949ba8;
+  --border-subtle: #252a34;
+  --border-strong: #343b49;
+  --accent: #f59e0b;
+  --accent-hover: #fbbf24;
+  --accent-contrast: #0c0e12;
+  --accent-soft: rgba(245, 158, 11, 0.13);
+  --grid-dot: rgba(243, 242, 238, 0.09);
+  --brain-primary: #f59e0b;
+  --brain-secondary: #94a3b8;
+  --sprite-hair: #64748b;
+  --sprite-pants: #cbd5e1;
+  --sprite-legs: #e2e8f0;
+  --sprite-shadow: rgba(255, 255, 255, 0.16);
+}
+
+@layer base {
+  html {
+    font-family: "Open Sans", system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    margin: 0;
+    min-height: 100vh;
+    transition: background-color 200ms ease, color 200ms ease;
+  }
+
+  .font-display {
+    font-family: "Bitcount Grid Double", "Open Sans", system-ui, sans-serif;
+    font-weight: 500;
+    letter-spacing: 0.015em;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+.stage-grid-bg {
+  background-image: radial-gradient(var(--grid-dot) 1.25px, transparent 1.25px);
+  background-size: 20px 20px;
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

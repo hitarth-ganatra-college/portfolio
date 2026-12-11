@@ -1,0 +1,7 @@
+3D Anatomical Brain Model (brain.glb) Attribution
+==================================================
+
+Source: itayinbarr/brainproject (https://github.com/itayinbarr/brainproject)
+Derived from: Z-Anatomy & BodyParts3D (© The Database Center for Life Science - DBCLS)
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/
